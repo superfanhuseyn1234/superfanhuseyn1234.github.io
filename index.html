@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EmilWebProject Co.</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: linear-gradient(to bottom, rgb(52, 81, 56), rgb(37, 59, 40));
+      color: white;
+      text-align: center;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+    }
+
+    .highlight {
+      color: #86efac;
+      font-weight: bold;
+    }
+
+    .contact-box {
+      display: inline-block;
+      background-color: white;
+      color: rgb(37, 59, 40);
+      padding: 14px 28px;
+      border-radius: 999px;
+      border: none;
+      font-size: 1rem;
+      font-weight: bold;
+      transition: 0.3s;
+      margin: 20px 0 30px;
+      text-decoration: none;
+    }
+
+    .contact-box:hover {
+      transform: scale(1.08);
+      cursor: pointer;
+      background-color: #dcfce7;
+    }
+
+    section {
+      margin-top: 50px;
+    }
+
+    .services-box,
+    .why-box,
+    .testimonial-box {
+      background-color: rgba(255, 255, 255, 0.08);
+      padding: 25px;
+      border-radius: 18px;
+      margin-top: 20px;
+    }
+
+    details {
+      margin-top: 20px;
+      background-color: rgba(255, 255, 255, 0.08);
+      padding: 18px;
+      border-radius: 15px;
+    }
+
+    summary {
+      font-size: 1.1rem;
+      font-weight: bold;
+      cursor: pointer;
+      list-style: none;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    ul {
+      list-style: none;
+      margin-top: 15px;
+      padding: 0;
+    }
+
+    li {
+      padding: 8px 0;
+      font-size: 1.05rem;
+    }
+
+    img {
+      width: 100%;
+      max-width: 900px;
+      height: auto;
+      border-radius: 20px;
+      margin-top: 30px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    }
+
+    blockquote {
+      font-style: italic;
+      font-size: 1.05rem;
+      margin-top: 15px;
+      color: #dcfce7;
+    }
+
+    footer {
+      margin-top: 60px;
+      padding: 20px;
+      font-size: 0.95rem;
+      color: #d1fae5;
+    }
+
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 2.2rem;
+      }
+
+      h2 {
+        font-size: 1.6rem;
+      }
+
+      p {
+        font-size: 1rem;
+      }
+
+      .contact-box {
+        width: 100%;
+        max-width: 320px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>EmilWebProject Co.</h1>
+      <p>
+        We build <span class="highlight">high-quality websites</span> for local businesses in Azerbaijan,
+        helping them grow faster and present themselves professionally online.
+      </p>
+
+      <a href="tel:+994513256553" class="contact-box">
+        Contact Me: +994 51 325 65 53
+      </a>
+
+      <p>
+        We mainly specialize in the <span class="highlight">business</span> side of web design 😉
+        Looking for an impressive website without extremely high prices?
+        We are currently offering a special discount for <span class="highlight">8 March</span>.
+      </p>
+    </header>
+
+    <section>
+      <h2>Our Services</h2>
+      <p>
+        Stop losing leads because of an outdated website.
+        Let’s build something <span class="highlight">modern, powerful, and memorable</span>.
+      </p>
+
+      <details>
+        <summary>▶ Click here to see our services</summary>
+        <ul>
+          <li>Web Design</li>
+          <li>Web Development</li>
+          <li>SEO Optimization</li>
+          <li>Content Creation</li>
+        </ul>
+      </details>
+    </section>
+
+    <section>
+      <picture>
+        <source
+          srcset="https://cdn.pixabay.com/photo/2015/01/08/18/29/entrepreneur-593358_1280.jpg"
+          media="(min-width: 800px)"
+        />
+        <img
+          src="https://cdn.pixabay.com/photo/2015/01/08/18/29/entrepreneur-593358_1280.jpg"
+          alt="A business person working on a laptop"
+        />
+      </picture>
+    </section>
+
+    <section class="why-box">
+      <h2>Why Choose Us?</h2>
+      <p>
+        We focus on creating detailed, professional websites that help businesses build trust,
+        attract more customers, and stand out from competitors.
+        Our goal is simple: deliver a website that looks great and works effectively.
+      </p>
+    </section>
+
+    <section class="testimonial-box">
+      <h2>Client Feedback</h2>
+      <blockquote>
+        “EmilWebProject Co. transformed our online presence and helped us reach new customers.
+        ⭐⭐⭐⭐⭐”
+      </blockquote>
+    </section>
+
+    <footer>
+      <p>© 2026 EmilWebProject Co. All rights reserved.</p>
+    </footer>
+  </div>
+</body>
+</html>
+
